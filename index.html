@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SEMMAI — A Legacy, Reimagined</title>
-<meta name="description" content="SEMMAI is heritage-inspired limited jewellery. One piece per design, limited by choice. Every piece narrates a story of its origin.">
+<meta name="description" content="SEMMAI is heritage-inspired jewellery, curated in small numbers. Every piece narrates a story of its origin.">
 <style>
 :root{--navy:#07182e;--navy2:#0c2340;--gold:#c9a45c;--gold2:#e6cf9a;--ivory:#f7f1e5;--ink:#1c2433}
 *{margin:0;padding:0;box-sizing:border-box}
@@ -71,7 +71,7 @@ footer .logo{margin-bottom:12px}
 
 <div class="hero">
   <h1>SEMMAI</h1>
-  <p>A legacy, reimagined. Heritage-inspired limited jewellery — one piece per design, limited by choice. Every piece narrates a story of its origin.</p>
+  <p>A legacy, reimagined. Heritage-inspired jewellery, curated in small numbers. Every piece narrates a story of its origin.</p>
   <a class="cta" href="#pieces">Explore the Pieces</a>
 </div>
 
@@ -90,7 +90,7 @@ footer .logo{margin-bottom:12px}
 
 <section id="pieces">
   <h2>The Pieces</h2>
-  <p class="sub">Some pieces are meant to be found, not repeated. Prices are shared on WhatsApp until our first launch prices are finalised.</p>
+  <p class="sub">Each piece is curated in small numbers, chosen with care. Prices are shared on WhatsApp until our first launch prices are finalised.</p>
   <div class="grid" id="grid"></div>
 </section>
 
@@ -98,7 +98,7 @@ footer .logo{margin-bottom:12px}
   <h2>Born From What Came Before</h2>
   <p class="sub">Jewellery is not merely something we wear. It carries the memory of civilisations, the imagination of artisans, the identity of cultures and the beauty of generations. SEMMAI is contemporary and heritage-inspired. We are not recreating the past — we are carrying its spirit forward.</p>
   <div class="promise">
-    <div><h3>One Piece Per Design</h3><p>Limited, by choice. When a piece finds its chosen one, it is not repeated.</p></div>
+    <div><h3>Curated in Small Numbers</h3><p>Each design is made in small numbers, chosen with care.</p></div>
     <div><h3>Free Styling Consultation</h3><p>Message us on WhatsApp and we will help you choose and style your piece.</p></div>
     <div><h3>Honest Materials</h3><p>Brass and non-precious metals, gold plated. We say exactly what a piece is.</p></div>
   </div>
@@ -152,7 +152,7 @@ PRODUCTS.forEach((p,i)=>{
    <h3>${p.name}</h3><div class="origin">Origin · ${p.origin}</div>
    <p class="story">${p.story}</p>
    <div class="price">${p.price?('₹'+p.price.toLocaleString('en-IN')):'Price on WhatsApp'}</div>
-   <div class="stock">${p.stock!==null?(p.stock>0?('Only '+p.stock+' available'):'Sold out'):'One piece per design · Limited, by choice'}</div>
+   <div class="stock">${p.stock!==null?(p.stock>0?('Only '+p.stock+' available'):'Sold out'):'Curated in small numbers'}</div>
    <button class="add" onclick="addToCart(${i})">Add to Cart</button></div>`;
   grid.appendChild(el);
 });
